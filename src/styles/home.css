@@ -1,0 +1,393 @@
+/* Why Read Books Section */
+.why-read-section {
+  padding: 5rem clamp(2rem, 6vw, 4.5rem);
+  background: linear-gradient(180deg, #f9f6f0 0%, #ede3d1 100%);
+}
+
+.why-read-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.why-read-content h2 {
+  text-align: center;
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  color: var(--text-primary);
+  margin-bottom: 3rem;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.benefit-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  padding: 2.5rem 2rem;
+  border-radius: 20px;
+  border: 1px solid rgba(201, 168, 117, 0.2);
+  box-shadow: 0 8px 32px rgba(45, 58, 46, 0.08);
+  transition: all 0.4s ease;
+  text-align: center;
+}
+
+.benefit-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 16px 48px rgba(45, 58, 46, 0.15);
+  border-color: rgba(201, 168, 117, 0.4);
+}
+
+.benefit-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.benefit-card h3 {
+  font-size: 1.4rem;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.benefit-card p {
+  color: var(--text-muted);
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+/* Featured Books Section */
+.featured-books-section {
+  padding: 5rem clamp(2rem, 6vw, 4.5rem);
+  background: linear-gradient(180deg, #ede3d1 0%, #f4ede0 100%);
+  text-align: center;
+}
+
+.featured-books-section h2 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  max-width: 1300px;
+  margin: 0 auto 3rem;
+}
+
+.featured-book-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(201, 168, 117, 0.2);
+  box-shadow: 0 8px 32px rgba(45, 58, 46, 0.08);
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.featured-book-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 20px 60px rgba(45, 58, 46, 0.2);
+  border-color: var(--accent-dark);
+}
+
+.featured-book-image {
+  position: relative;
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+  background: var(--bg-soft);
+}
+
+.featured-book-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.featured-book-card:hover .featured-book-image img {
+  transform: scale(1.1);
+}
+
+.book-rating {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 700;
+  color: var(--accent-dark);
+  box-shadow: 0 4px 12px rgba(45, 58, 46, 0.15);
+}
+
+.featured-book-info {
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.featured-book-info h4 {
+  font-size: 1.3rem;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.book-author {
+  color: var(--text-muted);
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+  font-style: italic;
+}
+
+.book-genre {
+  color: var(--accent-dark);
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.book-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(201, 168, 117, 0.2);
+}
+
+.book-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent-dark);
+}
+
+.quick-view-btn {
+  padding: 0.6rem 1.2rem;
+  background: var(--accent-dark);
+  color: var(--text-light);
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.quick-view-btn:hover {
+  background: var(--accent);
+  transform: translateX(3px);
+}
+
+.view-all-btn {
+  padding: 1.2rem 3rem;
+  background: var(--accent-dark);
+  color: var(--text-light);
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 6px 20px rgba(139, 115, 85, 0.3);
+}
+
+.view-all-btn:hover {
+  background: var(--accent);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(139, 115, 85, 0.4);
+}
+
+/* Customer Reviews Section */
+.reviews-section {
+  padding: 5rem clamp(2rem, 6vw, 4.5rem);
+  background: linear-gradient(180deg, #f4ede0 0%, #f9f6f0 100%);
+  text-align: center;
+}
+
+.reviews-section h2 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  color: var(--text-primary);
+  margin-bottom: 3rem;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto 3rem;
+}
+
+.review-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  padding: 2.5rem 2rem;
+  border-radius: 20px;
+  border: 1px solid rgba(201, 168, 117, 0.2);
+  box-shadow: 0 8px 32px rgba(45, 58, 46, 0.08);
+  transition: all 0.3s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(45, 58, 46, 0.12);
+}
+
+.review-stars {
+  font-size: 1.5rem;
+  color: var(--accent-dark);
+  margin-bottom: 1rem;
+}
+
+.review-text {
+  color: var(--text-primary);
+  line-height: 1.7;
+  font-size: 1.05rem;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.reviewer-name {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.overall-rating {
+  margin-top: 3rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(15px);
+  border-radius: 16px;
+  display: inline-block;
+}
+
+.overall-rating h3 {
+  font-size: 2rem;
+  color: var(--accent-dark);
+  margin-bottom: 0.5rem;
+}
+
+.overall-rating p {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+/* Newsletter Section */
+.newsletter-section {
+  padding: 5rem clamp(2rem, 6vw, 4.5rem);
+  background: linear-gradient(135deg, var(--accent-dark) 0%, var(--accent) 100%);
+}
+
+.newsletter-content {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  color: var(--text-light);
+}
+
+.newsletter-content h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 1rem;
+}
+
+.newsletter-content p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 1rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 1.2rem 1.5rem;
+  border-radius: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  color: white;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.newsletter-form input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.newsletter-form input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.newsletter-form button {
+  padding: 1.2rem 2.5rem;
+  background: white;
+  color: var(--accent-dark);
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.newsletter-form button:hover {
+  background: var(--text-light);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .benefits-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+
+  .featured-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+  }
+
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form button {
+    width: 100%;
+  }
+
+  .featured-book-image {
+    height: 280px;
+  }
+
+  .benefit-card {
+    padding: 2rem 1.5rem;
+  }
+}

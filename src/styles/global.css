@@ -1,0 +1,81 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #2d3a2e;
+  --bg-soft: #3d4f3e;
+  --bg-light: #e8dcc4;
+  --accent: #c9a875;
+  --accent-dark: #8b7355;
+  --text-primary: #2d3a2e;
+  --text-light: #f4ede0;
+  --text-muted: #6b7c6d;
+  --border: rgba(201, 168, 117, 0.3);
+}
+
+body {
+  font-family: "Garamond", "Georgia", serif;
+  background: linear-gradient(135deg, #e8dcc4 0%, #f4ede0 50%, #e8dcc4 100%);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+@media (max-width: 900px) {
+  .navbar,
+  .footer {
+    padding-inline: 1.5rem;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding-inline: 1.5rem;
+    gap: 2rem;
+  }
+
+  .hero-right {
+    order: -1;
+  }
+
+  .book-rows {
+    padding-inline: 1.5rem;
+  }
+
+  .book-card {
+    width: 140px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .footer-columns {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .book-card {
+    width: 120px;
+  }
+}

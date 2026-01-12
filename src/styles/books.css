@@ -1,0 +1,121 @@
+.books-section {
+  padding: 2rem clamp(2rem, 6vw, 4.5rem) 3.5rem;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: var(--accent-dark);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.marquee {
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.marquee-inner {
+  display: inline-flex;
+  gap: 1.2rem;
+  animation: scroll-left 40s linear infinite;
+}
+
+.marquee-left .marquee-inner {
+  animation-name: scroll-left;
+}
+
+.marquee-right .marquee-inner {
+  animation-name: scroll-right;
+}
+
+.book-card {
+  width: 180px;
+  flex-shrink: 0;
+  background: rgba(61, 79, 62, 0.3);
+  border-radius: 0.8rem;
+  padding: 0.9rem;
+  box-shadow: 0 6px 20px rgba(45, 58, 46, 0.25);
+  border: 1px solid var(--border);
+  transform-origin: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.book-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 35px rgba(45, 58, 46, 0.35);
+  border-color: var(--accent);
+}
+
+.book-cover {
+  border-radius: 0.6rem;
+  overflow: hidden;
+  margin-bottom: 0.6rem;
+  aspect-ratio: 2 / 3;
+  border: 2px solid var(--border);
+}
+
+.book-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.book-card h3 {
+  font-size: 0.9rem;
+  margin-bottom: 0.2rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.book-card p {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  margin-bottom: 0.3rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.price {
+  display: inline-block;
+  color: var(--accent-dark);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .book-card {
+    width: 150px;
+  }
+}
+
+@media (max-width: 500px) {
+  .book-card {
+    width: 130px;
+  }
+}
